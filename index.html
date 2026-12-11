@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arun &amp; Dhanya — Wedding Invitation | January 2, 2027</title>
+  <meta name="description"
+    content="Together with our families, we—Arun and Dhanya—warmly invite you to celebrate our wedding on Saturday, January 2, 2027." />
+  <meta name="theme-color" content="#1B3B2B" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Arun &amp; Dhanya — Wedding Invitation" />
+  <meta property="og:description"
+    content="Join us on Saturday, January 2, 2027 as we celebrate our marriage — Arun &amp; Dhanya." />
+  <meta property="og:image" content="couple-hero-portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Arun &amp; Dhanya — Wedding Invitation" />
+  <meta name="twitter:description" content="Saturday, January 2, 2027 · Manjuvayal, Kerala" />
+  <meta name="twitter:image" content="couple-hero-portrait.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Google Fonts: Pinyon Script (copperplate calligraphy), Cormorant Garamond (serif), Plus Jakarta Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Pinyon+Script&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="wedding-config.js"></script>
+  <script defer src="main.js"></script>
+</head>
+
+<body class="envelope-locked">
+  <div class="scroll-progress-track" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+  </div>
+  <a class="skip-link" href="#main-content">Skip to invitation content</a>
+
+  <!-- INTERACTIVE WAX-SEAL ENVELOPE ENTRY -->
+  <div class="envelope-overlay" id="envelope-entry" role="dialog" aria-modal="true"
+    aria-labelledby="envelope-couple-names">
+    <div class="envelope-bg" aria-hidden="true"></div>
+    <div class="env-glow" aria-hidden="true"></div>
+
+    <!-- Botanical Leaf Sprigs (Top-Left & Bottom-Right) -->
+    <img class="env-sprig env-sprig--tl" src="sol-leaf-sprig.avif" alt="" aria-hidden="true" />
+    <img class="env-sprig env-sprig--br" src="sol-leaf-sprig.avif" alt="" aria-hidden="true" />
+
+    <div class="envelope-stage">
+      <div class="env-head">
+        <p class="env-eyebrow" data-field="envelopeEyebrow">Two Hearts, One Forever</p>
+        <p class="env-lede" data-field="envelopeLede">
+          A beautiful journey begins with love, laughter, and a lifetime of togetherness.
+        </p>
+
+        <h2 class="env-names" id="envelope-couple-names">
+          <span data-field="partnerOneFirst">Arun</span>
+          <span class="env-amp" aria-hidden="true">&amp;</span>
+          <span data-field="partnerTwoFirst">Dhanya</span>
+        </h2>
+      </div>
+
+      <!-- Interactive Ivory Envelope with Bottle-Green Satin Ribbon & Wax Seal -->
+      <div class="envelope-wrap" id="envelope-wrap">
+        <div class="envelope-body" aria-hidden="true">
+          <div class="envelope-liner"></div>
+        </div>
+
+        <div class="envelope-card-peek" aria-hidden="true">
+          <span class="peek-label">Together With Our Families</span>
+          <span class="peek-monogram" data-field="shortTitle">Arun &amp; Dhanya</span>
+        </div>
+
+        <img class="envelope-pocket" src="envelope-pocket.png" alt="" aria-hidden="true" />
+
+        <div class="envelope-flap" aria-hidden="true">
+          <div class="envelope-flap-front">
+            <img class="envelope-flap-face" src="envelope-flap.png" alt="" />
+            <img class="wax-seal-img" src="wax-seal.png" alt="" />
+          </div>
+          <div class="envelope-flap-back-wrap">
+            <img class="envelope-flap-back" src="envelope-flap-back.png" alt="" />
+            <img class="wax-seal-img" src="wax-seal.png" alt="" />
+          </div>
+        </div>
+
+        <div class="envelope-ribbon-clip" aria-hidden="true">
+          <img class="envelope-ribbon-part envelope-ribbon-part--tr" src="envelope-ribbon-tr.png"
+            alt="" />
+          <img class="envelope-ribbon-part envelope-ribbon-part--bl" src="envelope-ribbon-bl.png"
+            alt="" />
+        </div>
+
+        <img class="envelope-closed-face" src="envelope-closed.jpg" alt="" aria-hidden="true" />
+
+        <button type="button" class="wax-seal-btn" id="open-envelope-btn"
+          aria-label="Tap the wax seal to open wedding invitation">
+          <span class="wax-seal-ripple" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <p class="env-hint">Tap the seal to open</p>
+
+      <p class="env-meta">
+        <span>Save the Date</span>
+        <span aria-hidden="true">&middot;</span>
+        <span data-field="city">Manjuvayal, Kerala</span>
+      </p>
+
+      <button type="button" class="env-skip-btn" id="skip-envelope-btn">Skip</button>
+    </div>
+
+    <div class="env-flash" aria-hidden="true"></div>
+  </div>
+
+  <main id="main-content">
+    <!-- 1. HERO SECTION (Signature Stationery Card + Framed Couple Portrait) -->
+    <section class="hero" id="hero" aria-labelledby="hero-names">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <img class="hero-sprig hero-sprig--tl" src="sol-leaf-sprig.avif" alt="" aria-hidden="true" />
+      <img class="hero-sprig hero-sprig--br" src="sol-leaf-sprig.avif" alt="" aria-hidden="true" />
+      <div class="hero-motes" aria-hidden="true">
+        <span class="hero-mote"></span>
+        <span class="hero-mote"></span>
+        <span class="hero-mote"></span>
+        <span class="hero-mote"></span>
+        <span class="hero-mote"></span>
+        <span class="hero-mote"></span>
+        <span class="hero-mote"></span>
+        <span class="hero-mote"></span>
+        <span class="hero-mote"></span>
+        <span class="hero-mote"></span>
+      </div>
+
+      <div class="container hero-card-container">
+        <div class="hero-stationery-card hero-entrance hero-entrance--0">
+          <p class="hero-kicker hero-entrance hero-entrance--1" data-field="togetherLine">
+            Together with our families
+          </p>
+
+          <div class="hero-heart-top hero-entrance hero-entrance--2" aria-hidden="true">
+            <span class="hero-heart-wing hero-heart-wing--left"></span>
+            <svg class="hero-heart-svg" viewBox="0 0 24 22" fill="currentColor">
+              <path
+                d="M12 20.6C11.6 20.6 11.2 20.45 10.9 20.15C6.45 16.05 1.5 11.55 1.5 6.85C1.5 3.65 4.05 1.2 7.2 1.2C9.15 1.2 10.95 2.15 12 3.65C13.05 2.15 14.85 1.2 16.8 1.2C19.95 1.2 22.5 3.65 22.5 6.85C22.5 11.55 17.55 16.05 13.1 20.15C12.8 20.45 12.4 20.6 12 20.6Z" />
+            </svg>
+            <span class="hero-heart-wing hero-heart-wing--right"></span>
+          </div>
+
+          <h1 class="hero-names" id="hero-names">
+            <span class="hero-name hero-entrance hero-entrance--3" data-field="partnerOne">Arun</span>
+            <span class="hero-names-amp hero-entrance hero-entrance--4" aria-label="and">&amp;</span>
+            <span class="hero-name hero-entrance hero-entrance--5" data-field="partnerTwo">Dhanya</span>
+          </h1>
+
+          <p class="hero-subtitle hero-entrance hero-entrance--6" data-field="heroSubtitle">
+            We joyfully invite you to celebrate our marriage
+          </p>
+
+          <div class="hero-date-box hero-entrance hero-entrance--7" id="hero-date-box">
+            <span class="corner-bracket corner-bracket--tl" aria-hidden="true"></span>
+            <span class="corner-bracket corner-bracket--br" aria-hidden="true"></span>
+            <div class="hero-date-stage">
+              <div class="hero-date-revealed" id="hero-date-content" aria-hidden="true">
+                <span class="hero-date" data-field="displayDate">Saturday, January 2, 2027</span>
+                <span class="hero-divider-dot" aria-hidden="true">&middot;</span>
+                <span class="hero-time" data-field="displayTime">10:30 AM</span>
+              </div>
+              <button type="button" class="date-veil" id="date-reveal-btn" aria-expanded="false"
+                aria-controls="hero-date-content">
+                <span class="date-veil-curtain date-veil-curtain--left" aria-hidden="true"></span>
+                <span class="date-veil-curtain date-veil-curtain--right" aria-hidden="true"></span>
+                <span class="date-veil-seam" aria-hidden="true"></span>
+                <span class="date-veil-label">
+                  <svg class="date-veil-spark" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                    <path d="M8 0.5L9.8 6.2L15.5 8L9.8 9.8L8 15.5L6.2 9.8L0.5 8L6.2 6.2L8 0.5Z" />
+                  </svg>
+                  <span>Tap to Reveal Our Date</span>
+                  <svg class="date-veil-spark" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                    <path d="M8 0.5L9.8 6.2L15.5 8L9.8 9.8L8 15.5L6.2 9.8L0.5 8L6.2 6.2L8 0.5Z" />
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <p class="hero-guest-greeting hero-entrance hero-entrance--8" id="hero-guest-greeting">
+            Dear <em id="hero-guest-name">Guest</em>, your presence would mean the world to us
+          </p>
+        </div>
+
+        <div class="hero-couple-wrap hero-entrance hero-entrance--9">
+          <div class="hero-couple-frame">
+            <span class="portrait-corner portrait-corner--tl" aria-hidden="true"></span>
+            <span class="portrait-corner portrait-corner--tr" aria-hidden="true"></span>
+            <span class="portrait-corner portrait-corner--bl" aria-hidden="true"></span>
+            <span class="portrait-corner portrait-corner--br" aria-hidden="true"></span>
+            <img id="hero-couple-image" src="couple-hero-portrait.jpg"
+              alt="Arun and Dhanya smiling together" width="617" height="1024" />
+          </div>
+        </div>
+
+        <a class="scroll-cue hero-entrance hero-entrance--10" href="#welcome" aria-label="Scroll down to invitation">
+          <span class="scroll-cue-line" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. WELCOME SECTION -->
+    <section class="section section-greenish welcome" id="welcome" aria-labelledby="welcome-heading">
+      <div class="container container-narrow text-center">
+        <p class="eyebrow reveal" data-field="welcomeEyebrow">With Love &amp; Blessings</p>
+        <h2 class="section-heading reveal" id="welcome-heading" data-field="welcomeHeading">
+          Bound by Love, Blessed by Family, Remembered Forever
+        </h2>
+
+        <!-- Graceful Botanical Divider -->
+        <div class="ornament-divider reveal" aria-hidden="true">
+          <span class="ornament-line"></span>
+          <svg class="ornament-sprig" viewBox="0 0 64 28" fill="none">
+            <path d="M6 14C18 14 26 14 32 14C38 14 46 14 58 14" stroke="currentColor" stroke-width="1"
+              stroke-linecap="round" />
+            <path d="M24 14C21 8 15 5 10 6C12 11 18 14 24 14Z" fill="currentColor" fill-opacity="0.2"
+              stroke="currentColor" stroke-width="0.9" />
+            <path d="M40 14C43 8 49 5 54 6C52 11 46 14 40 14Z" fill="currentColor" fill-opacity="0.2"
+              stroke="currentColor" stroke-width="0.9" />
+            <circle cx="32" cy="14" r="3" fill="#C5A467" />
+          </svg>
+          <span class="ornament-line"></span>
+        </div>
+
+        <p class="lead-copy reveal" data-field="welcomeMessage">
+          With the cherished benediction of our families, we invite you to witness our vows amid
+          autumn’s russet splendor, candlelight’s gentle radiance, and the cherished company of those
+          dearest to our hearts.
+        </p>
+      </div>
+    </section>
+
+    <!-- 3. COUPLE SECTION -->
+    <section class="section section-ivory couple" id="couple" aria-labelledby="couple-heading">
+      <div class="container">
+        <div class="couple-section-header text-center">
+          <p class="eyebrow couple-eyebrow reveal" data-field="coupleEyebrow">The Couple</p>
+          <div class="hero-heart-top couple-heart-divider reveal" aria-hidden="true">
+            <span class="hero-heart-wing hero-heart-wing--left"></span>
+            <svg class="hero-heart-svg" viewBox="0 0 24 22" fill="currentColor">
+              <path
+                d="M12 20.6C11.6 20.6 11.2 20.45 10.9 20.15C6.45 16.05 1.5 11.55 1.5 6.85C1.5 3.65 4.05 1.2 7.2 1.2C9.15 1.2 10.95 2.15 12 3.65C13.05 2.15 14.85 1.2 16.8 1.2C19.95 1.2 22.5 3.65 22.5 6.85C22.5 11.55 17.55 16.05 13.1 20.15C12.8 20.45 12.4 20.6 12 20.6Z" />
+            </svg>
+            <span class="hero-heart-wing hero-heart-wing--right"></span>
+          </div>
+          <h2 class="section-heading reveal" id="couple-heading" data-field="coupleHeading">
+            Two Souls, One Journey
+          </h2>
+        </div>
+
+        <div class="couple-showcase">
+          <article class="couple-person-card reveal">
+            <div class="couple-portrait-frame">
+              <img id="partner-one-image" class="couple-portrait-img couple-portrait-img--groom"
+                src="groom-arun.jpg" alt="Portrait of Arun Joseph" loading="lazy" width="768"
+                height="1024" />
+            </div>
+            <h3 class="couple-person-name" data-field="partnerOneFullName">Arun Joseph</h3>
+            <p class="couple-person-relation" data-field="partnerOneParentsLabel">Son of</p>
+            <p class="couple-person-parents" data-field="partnerOneParents">
+              K. J. Joseph (Late) &amp; Jessy Joseph
+            </p>
+          </article>
+
+          <div class="couple-center-amp reveal" aria-hidden="true">
+            <span class="couple-center-line"></span>
+            <span class="couple-center-glyph">&amp;</span>
+            <span class="couple-center-line"></span>
+          </div>
+
+          <article class="couple-person-card reveal">
+            <div class="couple-portrait-frame">
+              <img id="partner-two-image" class="couple-portrait-img couple-portrait-img--bride"
+                src="bride-dhanya.jpg" alt="Portrait of Dhanya Joseph" loading="lazy" width="767"
+                height="1024" />
+            </div>
+            <h3 class="couple-person-name" data-field="partnerTwoFullName">Dhanya Joseph</h3>
+            <p class="couple-person-relation" data-field="partnerTwoParentsLabel">Daughter of</p>
+            <p class="couple-person-parents" data-field="partnerTwoParents">
+              K. C. Joseph &amp; Philomina
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EVENT DETAILS SECTION -->
+    <section class="section section-greenish events" id="events" aria-labelledby="events-heading">
+      <div class="container">
+        <div class="celebrations-header text-center">
+          <p class="eyebrow couple-eyebrow reveal">The Celebrations</p>
+          <div class="celebrations-ornament reveal" aria-hidden="true">
+            <span class="hero-heart-wing hero-heart-wing--left"></span>
+            <svg class="celebrations-spark" viewBox="0 0 16 16" fill="currentColor">
+              <path d="M8 0.8L9.65 6.35L15.2 8L9.65 9.65L8 15.2L6.35 9.65L0.8 8L6.35 6.35L8 0.8Z" />
+            </svg>
+            <span class="hero-heart-wing hero-heart-wing--right"></span>
+          </div>
+          <h2 class="section-heading reveal" id="events-heading">Join Us in Our Joy</h2>
+        </div>
+
+        <div class="events-grid" id="events-grid">
+          <!-- Populated / hydrated from WEDDING_CONFIG.events -->
+          <article class="event-card reveal">
+            <div class="event-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M16 3V8" />
+                <path d="M13.5 5.5H18.5" />
+                <path d="M10 14L16 8L22 14" />
+                <path d="M8 14V27H24V14" />
+                <path d="M13.5 27V21.5C13.5 20.12 14.62 19 16 19C17.38 19 18.5 20.12 18.5 21.5V27" />
+                <path d="M5 27H27" />
+              </svg>
+            </div>
+            <h3 class="event-title">HOLY MATRIMONY</h3>
+            <p class="event-datetime">Saturday, January 2, 2027 | 10:30 AM</p>
+            <p class="event-venue">St. John the Baptist Church, Manjuvayal</p>
+            <div class="event-actions">
+              <a class="event-directions-btn" href="https://maps.app.goo.gl/Uh5reRh8zAouWhCcA?g_st=aw" target="_blank"
+                rel="noopener noreferrer">
+                <svg class="event-pin-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M8 1.5C5.1 1.5 2.75 3.85 2.75 6.75C2.75 10.65 8 14.75 8 14.75C8 14.75 13.25 10.65 13.25 6.75C13.25 3.85 10.9 1.5 8 1.5ZM8 8.75C6.9 8.75 6 7.85 6 6.75C6 5.65 6.9 4.75 8 4.75C9.1 4.75 10 5.65 10 6.75C10 7.85 9.1 8.75 8 8.75Z" />
+                </svg>
+                <span>Get Directions</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="event-card reveal">
+            <div class="event-icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M10.5 7L12.5 14.5C13 16.3 11.8 18 10 18.4C8.2 18.8 6.5 17.5 6.3 15.7L6 7H10.5Z" />
+                <path d="M9.6 18.4L10.8 25.5" />
+                <path d="M8 26H13.5" />
+                <path d="M21.5 7L26 7L25.7 15.7C25.5 17.5 23.8 18.8 22 18.4C20.2 18 19 16.3 19.5 14.5L21.5 7Z" />
+                <path d="M22.4 18.4L21.2 25.5" />
+                <path d="M18.5 26H24" />
+                <path d="M16 4V6.2" />
+                <path d="M13.5 5L14.5 6.5" />
+                <path d="M18.5 5L17.5 6.5" />
+              </svg>
+            </div>
+            <h3 class="event-title">WEDDING RECEPTION</h3>
+            <p class="event-datetime">Saturday, January 2, 2027 | 12:00 PM</p>
+            <p class="event-venue">St. John the Baptist Church, Parish Hall, Manjuvayal</p>
+            <div class="event-actions">
+              <a class="event-directions-btn" href="https://maps.app.goo.gl/Uh5reRh8zAouWhCcA?g_st=aw" target="_blank"
+                rel="noopener noreferrer">
+                <svg class="event-pin-icon" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M8 1.5C5.1 1.5 2.75 3.85 2.75 6.75C2.75 10.65 8 14.75 8 14.75C8 14.75 13.25 10.65 13.25 6.75C13.25 3.85 10.9 1.5 8 1.5ZM8 8.75C6.9 8.75 6 7.85 6 6.75C6 5.65 6.9 4.75 8 4.75C9.1 4.75 10 5.65 10 6.75C10 7.85 9.1 8.75 8 8.75Z" />
+                </svg>
+                <span>Get Directions</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. GALLERY SECTION (Before We Said "I Do" — 6 Cards) -->
+    <section class="section section-ivory gallery" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="memories-header text-center">
+          <p class="eyebrow couple-eyebrow reveal">Our Memories</p>
+          <div class="hero-heart-top couple-heart-divider reveal" aria-hidden="true">
+            <span class="hero-heart-wing hero-heart-wing--left"></span>
+            <svg class="hero-heart-svg" viewBox="0 0 24 22" fill="currentColor">
+              <path
+                d="M12 20.6C11.6 20.6 11.2 20.45 10.9 20.15C6.45 16.05 1.5 11.55 1.5 6.85C1.5 3.65 4.05 1.2 7.2 1.2C9.15 1.2 10.95 2.15 12 3.65C13.05 2.15 14.85 1.2 16.8 1.2C19.95 1.2 22.5 3.65 22.5 6.85C22.5 11.55 17.55 16.05 13.1 20.15C12.8 20.45 12.4 20.6 12 20.6Z" />
+            </svg>
+            <span class="hero-heart-wing hero-heart-wing--right"></span>
+          </div>
+          <h2 class="section-heading reveal" id="gallery-heading">Before We Said “I Do”</h2>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <figure class="gallery-item reveal">
+            <button type="button" class="gallery-trigger" data-gallery-index="0"
+              aria-label="Open larger view: Two Hearts, One Smile">
+              <img src="memory-3.jpg" alt="Arun and Dhanya standing side by side sharing a joyful smile"
+                loading="lazy" style="object-position: center 14%" />
+            </button>
+          </figure>
+          <figure class="gallery-item reveal">
+            <button type="button" class="gallery-trigger" data-gallery-index="1"
+              aria-label="Open larger view: Looking Forward Together">
+              <img src="memory-2.jpg"
+                alt="Arun and Dhanya smiling upward together in a soft winter illustration" loading="lazy"
+                style="object-position: center 58%" />
+            </button>
+          </figure>
+          <figure class="gallery-item reveal">
+            <button type="button" class="gallery-trigger" data-gallery-index="2"
+              aria-label="Open larger view: Blooms of Our Beginning">
+              <img src="memory-1.jpg" alt="Arun and Dhanya smiling together holding wedding bouquets"
+                loading="lazy" style="object-position: center 10%" />
+            </button>
+          </figure>
+          <figure class="gallery-item reveal">
+            <button type="button" class="gallery-trigger" data-gallery-index="3"
+              aria-label="Open larger view: Warm Afternoon Moments">
+              <img src="memory-4.jpg" alt="Portrait of Arun smiling outdoors" loading="lazy"
+                style="object-position: center 22%" />
+            </button>
+          </figure>
+          <figure class="gallery-item reveal">
+            <button type="button" class="gallery-trigger" data-gallery-index="4"
+              aria-label="Open larger view: Grace in Every Smile">
+              <img src="memory-5.jpg" alt="Portrait of Dhanya smiling outdoors holding a peacock feather"
+                loading="lazy" style="object-position: center 18%" />
+            </button>
+          </figure>
+          <figure class="gallery-item reveal">
+            <button type="button" class="gallery-trigger" data-gallery-index="5"
+              aria-label="Open larger view: Sketched in Love">
+              <img src="memory-6.jpg"
+                alt="Pencil sketch portrait of Arun and Dhanya smiling together against scenic hills" loading="lazy"
+                style="object-position: center 22%" />
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. COUNTDOWN SECTION -->
+    <section class="section section-green countdown-section" id="countdown" aria-labelledby="countdown-heading">
+      <div class="container text-center">
+        <p class="eyebrow eyebrow-light reveal">Counting Every Moment</p>
+        <h2 class="section-heading section-heading-light reveal" id="countdown-heading">
+          Until We Say “I Do”
+        </h2>
+
+        <div class="countdown-grid reveal" role="timer" aria-live="off" aria-label="Countdown to wedding ceremony">
+          <div class="countdown-card">
+            <span class="countdown-value" id="cd-days">0</span>
+            <span class="countdown-label">Days</span>
+          </div>
+          <div class="countdown-card">
+            <span class="countdown-value" id="cd-hours">00</span>
+            <span class="countdown-label">Hours</span>
+          </div>
+          <div class="countdown-card">
+            <span class="countdown-value" id="cd-minutes">00</span>
+            <span class="countdown-label">Minutes</span>
+          </div>
+          <div class="countdown-card">
+            <span class="countdown-value" id="cd-seconds">00</span>
+            <span class="countdown-label">Seconds</span>
+          </div>
+        </div>
+
+        <p class="countdown-status reveal" id="countdown-status" data-field="displayDate">
+          Saturday, January 2, 2027
+        </p>
+
+        <div class="countdown-actions reveal">
+          <a
+            class="btn-countdown-calendar"
+            id="countdown-calendar-btn"
+            href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Holy+Matrimony+%E2%80%94+Arun+%26+Dhanya&dates=20270102T103000/20270102T120000&ctz=Asia/Kolkata&location=St.+John+the+Baptist+Church%2C+Manjuvayal&details=Together+with+our+families%2C+we+joyfully+invite+you+to+celebrate+the+marriage+of+Arun+%26+Dhanya."
+            target="_blank"
+            rel="noopener noreferrer"
+            data-calendar-index="0"
+          >
+            <svg
+              class="btn-countdown-icon"
+              viewBox="0 0 16 16"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.35"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <rect x="2" y="3" width="12" height="11" rx="1.5" />
+              <path d="M5 1.5V4M11 1.5V4M2 6.5H14" />
+            </svg>
+            <span>Add to Calendar</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. RSVP SECTION -->
+    <section class="section section-greenish rsvp-section" id="rsvp" aria-labelledby="rsvp-heading">
+      <div class="container container-narrow">
+        <div class="rsvp-header text-center">
+          <p class="eyebrow couple-eyebrow reveal">RSVP</p>
+          <div class="hero-heart-top couple-heart-divider reveal" aria-hidden="true">
+            <span class="hero-heart-wing hero-heart-wing--left"></span>
+            <svg class="hero-heart-svg" viewBox="0 0 24 22" fill="currentColor">
+              <path
+                d="M12 20.6C11.6 20.6 11.2 20.45 10.9 20.15C6.45 16.05 1.5 11.55 1.5 6.85C1.5 3.65 4.05 1.2 7.2 1.2C9.15 1.2 10.95 2.15 12 3.65C13.05 2.15 14.85 1.2 16.8 1.2C19.95 1.2 22.5 3.65 22.5 6.85C22.5 11.55 17.55 16.05 13.1 20.15C12.8 20.45 12.4 20.6 12 20.6Z" />
+            </svg>
+            <span class="hero-heart-wing hero-heart-wing--right"></span>
+          </div>
+          <h2 class="section-heading reveal" id="rsvp-heading">Kindly Respond</h2>
+          <p class="rsvp-subtitle reveal">
+            Your presence would mean the world to us. Please let us know if you can join our
+            celebration.
+          </p>
+        </div>
+
+        <form class="rsvp-form rsvp-form--minimal reveal" id="rsvp-form" novalidate>
+          <div class="form-field">
+            <label class="sr-only" for="rsvp-name">Your Full Name</label>
+            <input class="form-input rsvp-clean-input" type="text" id="rsvp-name" name="name" autocomplete="name"
+              placeholder="Your Full Name" required aria-describedby="rsvp-name-error" />
+            <p class="field-error" id="rsvp-name-error" role="alert" hidden></p>
+          </div>
+
+          <div class="form-field">
+            <label class="sr-only" for="rsvp-email">Your Email Address</label>
+            <input class="form-input rsvp-clean-input" type="email" id="rsvp-email" name="email" autocomplete="email"
+              placeholder="Your Email Address" aria-describedby="rsvp-email-error" />
+            <p class="field-error" id="rsvp-email-error" role="alert" hidden></p>
+          </div>
+
+          <div class="form-field">
+            <label class="sr-only" for="rsvp-attendance">Will you attend?</label>
+            <div class="rsvp-select-wrap">
+              <select class="form-select rsvp-clean-input rsvp-clean-select is-placeholder" id="rsvp-attendance"
+                name="attendance" required aria-describedby="rsvp-attendance-error">
+                <option value="" disabled selected>Will you attend?</option>
+                <option value="attending">Joyfully Accepts</option>
+                <option value="declining">Regretfully Declines</option>
+              </select>
+              <svg class="rsvp-select-arrow" viewBox="0 0 12 8" fill="currentColor" aria-hidden="true">
+                <path d="M1.5 1.5L6 6.2L10.5 1.5H1.5Z" />
+              </svg>
+            </div>
+            <p class="field-error" id="rsvp-attendance-error" role="alert" hidden></p>
+          </div>
+
+          <div class="form-field">
+            <label class="sr-only" for="rsvp-wishes">Share your blessings &amp; wishes</label>
+            <textarea
+              class="form-textarea rsvp-clean-input rsvp-clean-textarea"
+              id="rsvp-wishes"
+              name="wishes"
+              rows="3"
+              maxlength="400"
+              placeholder="Share your blessings &amp; wishes for us"
+            ></textarea>
+          </div>
+
+          <div class="form-error-banner" id="rsvp-submit-error" role="alert" hidden></div>
+
+          <div class="form-actions">
+            <button type="submit" class="rsvp-submit-btn" id="rsvp-submit-btn">Send RSVP</button>
+          </div>
+        </form>
+
+        <!-- Clear Success State -->
+        <div class="rsvp-success" id="rsvp-success" role="status" aria-live="polite" hidden>
+          <div class="success-seal" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <circle cx="24" cy="24" r="22" stroke="currentColor" stroke-width="1.5" />
+              <path d="M15 24.5L21 30.5L33.5 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h3 class="success-title" id="rsvp-success-title">Thank You for Your Response</h3>
+          <p class="success-summary" id="rsvp-success-summary"></p>
+          <blockquote class="success-blessing" id="rsvp-success-blessing" hidden></blockquote>
+          <p class="success-mode-note" id="rsvp-mode-note" hidden></p>
+          <button type="button" class="btn btn-outline-green" id="rsvp-reset-btn">
+            Submit Another Response
+          </button>
+        </div>
+
+        <!-- Shared Blessings & Wishes Keepsake Wall -->
+        <div class="blessings-wall" id="blessings-wall" hidden>
+          <p class="blessings-wall-title">Shared Blessings &amp; Wishes</p>
+          <div class="blessings-list" id="blessings-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. CLOSING SECTION -->
+    <section class="section section-green closing" id="closing" aria-labelledby="closing-heading">
+      <div class="container container-narrow text-center">
+        <div class="closing-monogram reveal" aria-hidden="true" data-field="monogram">A &amp; D</div>
+        <h2 class="section-heading section-heading-light reveal" id="closing-heading" data-field="closingHeading">
+          With Love &amp; Gratitude
+        </h2>
+        <p class="closing-copy reveal" data-field="closingMessage">
+          Your presence, prayers, and warmth mean more to us than any gift. Thank you for traveling
+          near and far to celebrate the beginning of our forever.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-names" data-field="shortTitle">Arun &amp; Dhanya</p>
+      <p class="footer-date" data-field="displayDate">Saturday, January 2, 2027</p>
+      <p class="footer-location" data-field="locationSummary">
+        St. John the Baptist Church · Manjuvayal
+      </p>
+
+      <div class="footer-actions">
+        <a
+          class="btn-footer-action"
+          id="share-invitation-btn"
+          href="https://wa.me/?text=Together%20with%20our%20families%2C%20we%20(Arun%20%26%20Dhanya)%20joyfully%20invite%20you%20to%20celebrate%20our%20wedding%20on%20Saturday%2C%20January%202%2C%202027%20at%2010%3A30%20AM.%0AVenue%3A%20St.%20John%20the%20Baptist%20Church%20%C2%B7%20Manjuvayal"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg
+            class="btn-footer-icon"
+            viewBox="0 0 16 16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.35"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="3.5" r="1.8" />
+            <circle cx="4" cy="8" r="1.8" />
+            <circle cx="12" cy="12.5" r="1.8" />
+            <path d="M5.6 7.1L10.4 4.4M5.6 8.9L10.4 11.6" />
+          </svg>
+          <span>Share Invitation</span>
+        </a>
+
+        <button type="button" class="btn-footer-action" id="replay-animation-btn">
+          <svg
+            class="btn-footer-icon"
+            viewBox="0 0 16 16"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.35"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M3 8A5 5 0 1 0 4.8 4.2" />
+            <path d="M3 2.5V5.5H6" />
+          </svg>
+          <span>Replay Animation</span>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Wedding Song (plays smoothly after envelope reveal) & Sound Toggle -->
+  <audio id="wedding-audio" preload="auto" loop>
+    <source src="wedding-song.mp3" type="audio/mpeg" />
+  </audio>
+  <button type="button" class="sound-toggle" id="sound-toggle" aria-pressed="false" aria-label="Toggle wedding music"
+    hidden>
+    <span class="sound-toggle-bars" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </span>
+    <span class="sound-toggle-label" id="sound-toggle-label">Sound On</span>
+  </button>
+
+  <!-- ACCESSIBLE GALLERY LIGHTBOX -->
+  <div class="lightbox" id="gallery-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close enlarged photo">
+        <span aria-hidden="true">&times;</span>
+      </button>
+
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-nav--prev" id="lightbox-prev"
+          aria-label="Previous photograph">
+          <span aria-hidden="true">&#8592;</span>
+        </button>
+
+        <figure class="lightbox-figure">
+          <img id="lightbox-image" src="" alt="" />
+          <figcaption class="lightbox-caption-wrap">
+            <span id="lightbox-caption"></span>
+            <span class="lightbox-counter" id="lightbox-counter"></span>
+          </figcaption>
+        </figure>
+
+        <button type="button" class="lightbox-nav lightbox-nav--next" id="lightbox-next" aria-label="Next photograph">
+          <span aria-hidden="true">&#8594;</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

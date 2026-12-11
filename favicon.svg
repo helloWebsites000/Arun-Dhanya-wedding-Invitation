@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Arun and Dhanya Wedding Monogram">
+  <rect width="64" height="64" rx="14" fill="#1B3B2B" />
+  <rect x="4" y="4" width="56" height="56" rx="11" fill="none" stroke="#c7a25a" stroke-width="1.5" stroke-opacity="0.7" />
+  <text x="32" y="41" text-anchor="middle" font-family="Georgia, serif" font-size="25" font-style="italic" fill="#fdf9f0" letter-spacing="1">A&amp;D</text>
+</svg>
