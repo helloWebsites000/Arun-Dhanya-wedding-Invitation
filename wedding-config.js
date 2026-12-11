@@ -70,7 +70,7 @@ window.WEDDING_CONFIG = {
       date: "Saturday, January 2, 2027",
       time: "10:30 AM",
       venue: "St. John the Baptist Church, Manjuvayal",
-      directionsUrl: "https://maps.app.goo.gl/Uh5reRh8zAouWhCcA?g_st=aw",
+      directionsUrl: "https://www.google.com/maps/place/St.+John+the+Baptist+Church,+Manjuvayal/@11.4385424,76.0360397,17z/data=!3m1!4b1!4m6!3m5!1s0x3ba66b9fdafb8725:0x4b38d82cc9b73c48!8m2!3d11.4385424!4d76.0386146!16s%2Fg%2F11g9jglv7c?authuser=0&entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
       calendarTitle: "Holy Matrimony — Arun & Dhanya",
       calendarStart: "20270102T103000",
       calendarEnd: "20270102T120000"
@@ -83,7 +83,7 @@ window.WEDDING_CONFIG = {
       date: "Saturday, January 2, 2027",
       time: "12:00 PM",
       venue: "St. John the Baptist Church, Parish Hall, Manjuvayal",
-      directionsUrl: "https://maps.app.goo.gl/Uh5reRh8zAouWhCcA?g_st=aw",
+      directionsUrl: "https://www.google.com/maps/place/St.+John+the+Baptist+Church,+Manjuvayal/@11.4385424,76.0360397,17z/data=!3m1!4b1!4m6!3m5!1s0x3ba66b9fdafb8725:0x4b38d82cc9b73c48!8m2!3d11.4385424!4d76.0386146!16s%2Fg%2F11g9jglv7c?authuser=0&entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D",
       calendarTitle: "Wedding Reception — Arun & Dhanya",
       calendarStart: "20270102T120000",
       calendarEnd: "20270102T153000"
