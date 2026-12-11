@@ -51,7 +51,7 @@ window.WEDDING_CONFIG = {
     locationSummary: "St. John the Baptist Church · Manjuvayal",
     rsvpDeadline: "December 24, 2026",
     // Optional: set your hosted URL (e.g. "https://arun-dhanya.vercel.app") to override the current browser link when sharing
-    shareUrl: ""
+    shareUrl: "https://hellowebsites000.github.io/Arun-Dhanya-wedding-Invitation/"
   },
 
   welcome: {
