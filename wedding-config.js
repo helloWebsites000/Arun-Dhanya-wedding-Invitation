@@ -51,7 +51,7 @@ window.WEDDING_CONFIG = {
     locationSummary: "St. John the Baptist Church · Manjuvayal",
     rsvpDeadline: "December 24, 2026",
     // Optional: set your hosted URL (e.g. "https://arun-dhanya.vercel.app") to override the current browser link when sharing
-    shareUrl: "https://hellowebsites000.github.io/Arun-Dhanya-wedding-Invitation/"
+    shareUrl: ""
   },
 
   welcome: {
@@ -98,10 +98,10 @@ window.WEDDING_CONFIG = {
       position: "center 14%"
     },
     {
-      src: "memory-2.jpg",
-      alt: "Arun and Dhanya smiling upward together in a soft winter illustration",
-      caption: "Looking Forward Together",
-      position: "center 58%"
+      src: "memory-6.jpg",
+      alt: "Pencil sketch portrait of Arun and Dhanya smiling together against scenic hills",
+      caption: "Sketched in Love",
+      position: "center 22%"
     },
     {
       src: "memory-1.jpg",
@@ -110,22 +110,10 @@ window.WEDDING_CONFIG = {
       position: "center 10%"
     },
     {
-      src: "memory-4.jpg",
-      alt: "Portrait of Arun smiling outdoors",
-      caption: "Warm Afternoon Moments",
-      position: "center 22%"
-    },
-    {
-      src: "memory-5.jpg",
-      alt: "Portrait of Dhanya smiling outdoors holding a peacock feather",
-      caption: "Grace in Every Smile",
-      position: "center 18%"
-    },
-    {
-      src: "memory-6.jpg",
-      alt: "Pencil sketch portrait of Arun and Dhanya smiling together against scenic hills",
-      caption: "Sketched in Love",
-      position: "center 22%"
+      src: "memory-2.jpg",
+      alt: "Arun and Dhanya smiling upward together in a soft winter illustration",
+      caption: "Looking Forward Together",
+      position: "center 58%"
     }
   ],
 
